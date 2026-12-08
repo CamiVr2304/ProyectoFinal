@@ -1,0 +1,7 @@
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csprojResolveAssemblyReference.cache
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.MainForm.resources
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.GenerateResource.Cache
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.pdb
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe
+C:\Users\CC1_PC36\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.pdb
