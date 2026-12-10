@@ -28,5 +28,18 @@ namespace ProyectoFinal
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		void BtnCerrarClick(object sender, EventArgs e)
+		{
+			   this.Close();
+		}
+		void BtnSalirClick(object sender, EventArgs e)
+		{
+			DialogResult respuesta = MessageBox.Show(
+                "¿Deseas salir?","Confirmar salida",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+            if (respuesta == DialogResult.Yes)
+            {
+                Application.Exit();
+		}
 	}
+}
 }

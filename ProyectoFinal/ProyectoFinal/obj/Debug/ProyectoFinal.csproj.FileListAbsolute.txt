@@ -13,3 +13,12 @@ C:\Users\CC1_PC40\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFi
 C:\Users\CC1_PC40\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.GenerateResource.Cache
 C:\Users\CC1_PC40\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe
 C:\Users\CC1_PC40\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.pdb
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.pdb
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csprojResolveAssemblyReference.cache
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.FrmPrincipal.resources
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.MainForm.resources
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.GenerateResource.Cache
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.pdb
+C:\Users\jaime\ProyectoFinal\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.FrmAcercaDe.resources
