@@ -99,6 +99,7 @@ namespace ProyectoFinal
 			this.Controls.Add(this.label1);
 			this.Name = "MainForm";
 			this.Text = "LOGIN";
+			this.Load += new System.EventHandler(this.MainFormLoad);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}

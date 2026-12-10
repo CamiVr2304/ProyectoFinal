@@ -72,5 +72,10 @@ namespace ProyectoFinal
 			}
 		}
 		
+		
+		void MainFormLoad(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
