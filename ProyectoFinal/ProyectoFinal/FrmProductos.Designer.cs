@@ -43,13 +43,11 @@ namespace ProyectoFinal
 			this.label4 = new System.Windows.Forms.Label();
 			this.label5 = new System.Windows.Forms.Label();
 			this.label6 = new System.Windows.Forms.Label();
-			this.LBL7 = new System.Windows.Forms.Label();
 			this.txtClave = new System.Windows.Forms.TextBox();
 			this.txtNombre = new System.Windows.Forms.TextBox();
 			this.txtCategoria = new System.Windows.Forms.TextBox();
 			this.txtPrecio = new System.Windows.Forms.TextBox();
 			this.txtExistencia = new System.Windows.Forms.TextBox();
-			this.txtDescripcion = new System.Windows.Forms.TextBox();
 			this.btnGuardar = new System.Windows.Forms.Button();
 			this.btnActualizar = new System.Windows.Forms.Button();
 			this.btnEliminar = new System.Windows.Forms.Button();
@@ -122,14 +120,6 @@ namespace ProyectoFinal
 			this.label6.TabIndex = 6;
 			this.label6.Text = "Existencia:";
 			// 
-			// LBL7
-			// 
-			this.LBL7.Location = new System.Drawing.Point(296, 164);
-			this.LBL7.Name = "LBL7";
-			this.LBL7.Size = new System.Drawing.Size(100, 23);
-			this.LBL7.TabIndex = 7;
-			this.LBL7.Text = "Descripcion:";
-			// 
 			// txtClave
 			// 
 			this.txtClave.Location = new System.Drawing.Point(113, 84);
@@ -165,14 +155,6 @@ namespace ProyectoFinal
 			this.txtExistencia.Size = new System.Drawing.Size(115, 20);
 			this.txtExistencia.TabIndex = 12;
 			// 
-			// txtDescripcion
-			// 
-			this.txtDescripcion.Location = new System.Drawing.Point(370, 164);
-			this.txtDescripcion.Multiline = true;
-			this.txtDescripcion.Name = "txtDescripcion";
-			this.txtDescripcion.Size = new System.Drawing.Size(135, 42);
-			this.txtDescripcion.TabIndex = 13;
-			// 
 			// btnGuardar
 			// 
 			this.btnGuardar.Location = new System.Drawing.Point(44, 212);
@@ -181,6 +163,7 @@ namespace ProyectoFinal
 			this.btnGuardar.TabIndex = 14;
 			this.btnGuardar.Text = "Guardar";
 			this.btnGuardar.UseVisualStyleBackColor = true;
+			this.btnGuardar.Click += new System.EventHandler(this.BtnGuardarClick);
 			// 
 			// btnActualizar
 			// 
@@ -190,6 +173,7 @@ namespace ProyectoFinal
 			this.btnActualizar.TabIndex = 15;
 			this.btnActualizar.Text = "Actualizar";
 			this.btnActualizar.UseVisualStyleBackColor = true;
+			this.btnActualizar.Click += new System.EventHandler(this.BtnActualizarClick);
 			// 
 			// btnEliminar
 			// 
@@ -255,13 +239,11 @@ namespace ProyectoFinal
 			this.Controls.Add(this.btnEliminar);
 			this.Controls.Add(this.btnActualizar);
 			this.Controls.Add(this.btnGuardar);
-			this.Controls.Add(this.txtDescripcion);
 			this.Controls.Add(this.txtExistencia);
 			this.Controls.Add(this.txtPrecio);
 			this.Controls.Add(this.txtCategoria);
 			this.Controls.Add(this.txtNombre);
 			this.Controls.Add(this.txtClave);
-			this.Controls.Add(this.LBL7);
 			this.Controls.Add(this.label6);
 			this.Controls.Add(this.label5);
 			this.Controls.Add(this.label4);
@@ -274,6 +256,7 @@ namespace ProyectoFinal
 			((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
+
 		}
 		private System.Windows.Forms.DataGridView dgvProductos;
 		private System.Windows.Forms.Button btnBuscar;
@@ -283,13 +266,11 @@ namespace ProyectoFinal
 		private System.Windows.Forms.Button btnEliminar;
 		private System.Windows.Forms.Button btnActualizar;
 		private System.Windows.Forms.Button btnGuardar;
-		private System.Windows.Forms.TextBox txtDescripcion;
 		private System.Windows.Forms.TextBox txtExistencia;
 		private System.Windows.Forms.TextBox txtPrecio;
 		private System.Windows.Forms.TextBox txtCategoria;
 		private System.Windows.Forms.TextBox txtNombre;
 		private System.Windows.Forms.TextBox txtClave;
-		private System.Windows.Forms.Label LBL7;
 		private System.Windows.Forms.Label label6;
 		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.Label label4;
